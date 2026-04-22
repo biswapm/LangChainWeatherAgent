@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(agent365:make-ai-teammate)",
+      "Skill(agent365:make-ai-teammate:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "agent365@agent365-skills": true
+  }
+}
